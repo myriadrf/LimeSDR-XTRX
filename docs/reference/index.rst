@@ -8,6 +8,7 @@ Please ensure that you select the correct version for your hardware and see the 
 .. toctree::
    :maxdepth: 1
    
+   v1.4 <v1.4/index>
    v1.3 <v1.3/index>
    v1.2 <v1.2/index>
    changelog

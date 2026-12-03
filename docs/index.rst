@@ -144,7 +144,7 @@ Devices
   * 5x clock management tiles (MMCM + PLL)
   * FPGA configuration from SPI flash or via JTAG
 
-* USB 2.0 controller: Microchip USB3333E-GL
+* USB 2.0 controller: Microchip USB3333E-GL (v1.2, v1.3) or USB3317C-GJ-TR (v1.4)
 * Temperature sensor: TMP1075NDRLR
 
 
@@ -153,11 +153,11 @@ Clock system
 
 * 26.00 MHz onboard VCTCXO
 * VCTCXO may be tuned by GPSDO function or external PPS reference
-* Reference clock input (U.FL and mPCIe) and output (mPCIe; U.FL optional)
-* 1PPS input (U.FL and mPCIe) and output (mPCIe) 
+* Reference clock input (coaxial connector X7 and mPCIe) and output (mPCIe; coaxial connector X14 on v1.4, X7 optional on v1.2 and v1.3)
+* 1PPS input (coaxial connector X6 and mPCIe) and output (mPCIe)
 
 .. Note::
-   U.FL connector X7 is a reference clock input by default. It can be changed to a clock output by a resistor change (see the Reference Clock section of the User Guide).
+   On v1.2 and v1.3 boards, U.FL connector X7 is a reference clock input by default. It can be changed to a clock output by a resistor change (see the Reference Clock section of the User Guide). On v1.4 boards, X7 is an input only and a dedicated clock output connector (X14) is provided.
 
 Memory
 ======
@@ -178,7 +178,7 @@ Connections
 
 * Mini PCIe edge connector
 * USB 2.0 (Micro-B) socket
-* Coaxial RF and clock (U.FL female) connectors
+* Coaxial RF and clock connectors (U.FL female; clock and 1PPS connectors are MHF4 on v1.4)
 * FPGA GPIO 8-pin FPC connector
 * FPGA JTAG connector (not fitted by default)
 * RF baseband 15-pin FPC connectors

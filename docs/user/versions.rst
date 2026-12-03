@@ -1,9 +1,9 @@
 Board Versions
 ##############
 
-There are currently two production versions of the LimeSDR XTRX board: v1.2 and v1.3. 
+There are currently three production versions of the LimeSDR XTRX board: v1.2, v1.3 and v1.4.
 
-v1.2 and v1.3 boards are supported by the same software. New hardware features added in each board version are listed in Table 1. For a full list of changes, see the :doc:`/reference/changelog`.
+v1.2, v1.3 and v1.4 boards are supported by the same software. New hardware features added in each board version are listed in Table 1. For a full list of changes, see the :doc:`/reference/changelog`.
 
 .. list-table:: Table 1. New features in each board version
    :header-rows: 1
@@ -11,6 +11,10 @@ v1.2 and v1.3 boards are supported by the same software. New hardware features a
 
    * - Version
      - New features
+   * - v1.4
+     - Dedicated reference clock output connector (X14).
+
+       Option to connect LMS7002M test outputs to the 1PPS connector (X6) for measurement.
    * - v1.3
      - Dedicated clock buffer (LMK00105) for improved reference clock distribution.
 
@@ -20,12 +24,17 @@ v1.2 and v1.3 boards are supported by the same software. New hardware features a
    * - v1.2
      - First production version.
 
+.. figure:: /images/LimeSDR-XTRX_v1.4_3D_top.png
+  :width: 600
+
+  Figure 1. LimeSDR XTRX v1.4 board top view
+
 .. figure:: /images/LimeSDR-XTRX_v1.3_3D_top.png
   :width: 600
 
-  Figure 1. LimeSDR XTRX v1.3 board top view
+  Figure 2. LimeSDR XTRX v1.3 board top view
 
 .. figure:: /images/LimeSDR-XTRX_v1.2_3D_top.png
   :width: 600
 
-  Figure 2. LimeSDR XTRX v1.2 board top view
+  Figure 3. LimeSDR XTRX v1.2 board top view
