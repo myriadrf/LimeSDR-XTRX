@@ -11,7 +11,7 @@ The RF network contains matching networks, RF switches and U.FL connectors (X1, 
 Frequency Range
 ===============
 
-Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path, and the appropriate path should be selected according to the operating frequency. On the receive side, the low-band path (RX_L) is recommended for frequencies below 1.5 GHz, the high-band path (RX_H) for frequencies of 2.2 GHz and above, and the wideband path (RX_W) for frequencies in between. On the transmit side, the TX1_2 and TX2_2 paths are recommended for frequencies below 2.6 GHz and the TX1_1 and TX2_1 paths for frequencies of 2.6 GHz and above. The recommended frequency ranges for all ports are summarised in Table 5.
+Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path, and the appropriate path should be selected according to the operating frequency. On the receive side, the low-band path (RX_L) is recommended for frequencies below 1.5 GHz, the high-band path (RX_H) for frequencies of 2.2 GHz and above, and the wideband path (RX_W) for frequencies in between. On the transmit side, the TX1_2 and TX2_2 paths are recommended for frequencies below 2.5 GHz and the TX1_1 and TX2_1 paths for frequencies of 2.5 GHz and above. The recommended frequency ranges for all ports are summarised in Table 5.
 
 .. note::
    The recommended frequency ranges are approximate values that cover most use cases, not hard limits of the RF paths. The optimum path may vary depending on other factors, such as the antenna and RF front-end parameters.
@@ -22,13 +22,13 @@ Each LMS7002M RF transceiver TX and RX port is connected to a dedicated RF path,
    * - RF transceiver port
      - Recommended frequency range
    * - TX1_1, TX2_1
-     - 2.6 GHz and above
+     - Above 2.5 GHz
    * - TX1_2, TX2_2
-     - Below 2.6 GHz
+     - Below 2.5 GHz
    * - RX1_H, RX2_H
-     - 2.2 GHz and above
+     - Above 2.2 GHz
    * - RX1_W, RX2_W
-     - 1.5 GHz to 2.2 GHz
+     - Between 1.5 GHz and 2.2 GHz
    * - RX1_L, RX2_L
      - Below 1.5 GHz
 

@@ -4,14 +4,14 @@ Hardware Setup
 Host Interface
 **************
 
-LimeSDR XTRX should be plugged into a Mini PCIe slot on the host device. 
+LimeSDR XTRX should be plugged into a Mini PCIe slot on the host device.
 
 The host must provide a PCIe Gen 2 x1 or x2 interface, and supply power via the Mini PCIe connector.
 
 Typically, LimeSDR XTRX is connected to a PC's PCIe slot via a Mini PCIe adapter, such as the `LimeFEA mPCIe`_.
 
 .. note::
-   Most COTS equipment with Mini PCIe slots provides only a single PCIe lane (x1), which will result in slightly reduced bandwidth. 
+   Most COTS equipment with Mini PCIe slots provides only a single PCIe lane (x1), which will result in slightly reduced bandwidth.
    
    A custom baseboard or adapter is required to use both PCIe lanes (x2), but PCIe x1 operation is sufficient for most use cases.
 
@@ -38,19 +38,19 @@ RF Connections
 
 .. table:: Table 2. RF Connectors
          
-   +--------------------+----------+--------------+----------+-----------------------+
-   | **Connector**      | **Type** | **Function** | **Band** | **Recommended range** |
-   +====================+==========+==============+==========+=======================+
-   | X1 (Ch1), X3 (Ch2) | U.FL     | TX output    | TX low   | Below 2.6 GHz         |
-   |                    |          |              +----------+-----------------------+
-   |                    |          |              | TX high  | 2.6 GHz and above     |
-   +--------------------+----------+--------------+----------+-----------------------+
-   | X2 (Ch1), X4 (Ch2) | U.FL     | RX input     | RX low   | Below 1.5 GHz         |
-   |                    |          |              +----------+-----------------------+
-   |                    |          |              | RX wide  | 1.5 GHz to 2.2 GHz    |
-   |                    |          |              +----------+-----------------------+
-   |                    |          |              | RX high  | 2.2 GHz and above     |
-   +--------------------+----------+--------------+----------+-----------------------+
+   +--------------------+----------+--------------+----------+-----------------------------+
+   | **Connector**      | **Type** | **Function** | **Band** | **Recommended range**       |
+   +====================+==========+==============+==========+=============================+
+   | X1 (Ch1), X3 (Ch2) | U.FL     | TX output    | TX low   | Below 2.5 GHz               |
+   |                    |          |              +----------+-----------------------------+
+   |                    |          |              | TX high  | Above 2.5 GHz               |
+   +--------------------+----------+--------------+----------+-----------------------------+
+   | X2 (Ch1), X4 (Ch2) | U.FL     | RX input     | RX low   | Below 1.5 GHz               |
+   |                    |          |              +----------+-----------------------------+
+   |                    |          |              | RX wide  | Between 1.5 GHz and 2.2 GHz |
+   |                    |          |              +----------+-----------------------------+
+   |                    |          |              | RX high  | Above 2.2 GHz               |
+   +--------------------+----------+--------------+----------+-----------------------------+
 
 .. note::
    The recommended frequency ranges are approximate values that cover most use cases, not hard limits of the RF paths. The optimum path may vary depending on other factors, such as the antenna and RF front-end parameters.
